@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nivetha Nagaraj Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+      background: url("5590457.jpg") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    /* Navigation Bar */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #161515;
+      padding: 10px 0;
+      z-index: 1000;
+      color: white;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      color: #ecf0f1;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      margin: 10px 0 0 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f39c12;
+    }
+
+    /* Sections */
+    section {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding-top: 100px;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(50px);
+      animation: sectionFade 1s ease forwards;
+    }
+
+    @keyframes sectionFade {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .home-container {
+      display: flex;
+      min-height: 50vh;
+      padding: 60px 20px;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 60px;
+      margin-top: 20px;
+    }
+
+    img {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      display: block;
+      margin-top: 250px;
+      margin-left: 40px;
+      border: 2px double #ecf0f1;
+      position: fixed;
+    }
+
+    
+    
+
+    .home-text, .about-text {
+      max-width: 500px;
+      text-align: left;
+      color: #ecf0f1;
+    }
+
+    /* Skills & Internships Cards */
+    .card-container, .card-container1 {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      color: #ecf0f1;
+    }
+    #skills{
+      color: #ecf0f1;
+    }
+    #internships{
+      color: #ecf0f1;
+    }
+    #contact{
+      color: #ecf0f1;
+    }
+
+    .card, .card1 {
+      background: #000709;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .card {
+      width: 100px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .card1 {
+      width: 300px;
+      text-align: left;
+    }
+
+    .card:hover, .card1:hover {
+      transform: translateY(-10px);
+      background: rgb(123, 121, 118);
+      color: #000;
+    }
+
+    /* Contact Section */
+    #contact p {
+      color: #ecf0f1;
+    }
+
+    .icons {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .icons div a {
+      font-size: 30px;
+      transition: transform 0.3s;
+    }
+
+    .icons div a:hover i {
+      animation: bounce 0.6s;
+      text-shadow: 0 0 10px currentColor, 0 0 20px currentColor;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .whatsapp a { color: #25D366; }
+    .linkedin a { color: #0077b5; }
+    .gmail a { color: #ea4335; }
+
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Nivetha Nagaraj</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <img src="WhatsApp Image 2026-06-01 at 1.44.19 PM.jpeg">
+
+  <!-- Home Section -->
+  <section id="home">
+    <div class="home-container">
+      <div class="home-text">
+        <h2>Welcome</h2>
+        <p>Hii, I am Nivetha B.E ECE Student At P.A. College of Engineering and Technology.  
+           Explore my portfolio showcasing skills, internships, and career journey.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="home-container">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>I am a passionate Full Stack Developer with a background in Electronics and Communication Engineering.  
+           I enjoy solving problems, building dynamic web applications, and continuously learning new technologies.
+           My hobbies include photography, traveling, exploring cultures, and music.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card-container1">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">Python</div>
+      <div class="card">C</div>
+    </div>
+  </section>
+
+  <!-- Internships Section -->
+  <section id="internships">
+    <h2>Internships</h2>
+    <div class="card-container">
+      <div class="card1">
+        <h3>Full Stack Intern – Infosys</h3>
+        <p>Mar 2025 – Jun 2025</p>
+        <p>Developed responsive web apps, optimized queries, and used Git for version control.</p>
+      </div>
+      <div class="card1">
+        <h3>Web Development Intern – AppnStruck</h3>
+        <p>Jan 2026 – Present</p>
+        <p>Building dynamic websites with modern frameworks and UI/UX principles.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: nivethanagaraj05@gmail.com</p>
+    <p>Phone: +91 9629453632</p>
+    <div class="icons">
+      <div class="whatsapp">
+        <a href="https://wa.me/919629453632" target="_blank">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+      <div class="linkedin">
+        <a href="https://www.linkedin.com/in/yourprofile" target="_blank">
+          <i class="fab fa-linkedin"></i>
+        </a>
+      </div>
+      <div class="gmail">
+        <a href="mailto:nivethanagaraj05@gmail.com">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

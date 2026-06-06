@@ -1,0 +1,19 @@
+
+    .box1{
+        border:10px ;
+        border-style:dashed;
+    }
+    .box2{
+        border:20px;
+        border-style: double;
+        border-color: blue;
+    }
+    .box3{
+        border:30px;
+        border-style:dotted;
+        border-color:red ;
+    }
+    .box4{
+        border:20px double gold;
+        
+    }
